@@ -75,3 +75,22 @@ The dashboard is served by the ESP32 itself. Its API routes are:
 - The firmware's obstacle logic treats a missing ultrasonic echo as an open path. Test sensor range and fail-safe behavior before running unattended.
 - Test with drive wheels raised, at the 30% preset, and keep access to the physical power switch.
 - This package has been organized from the supplied source. It has **not** been compiled with the Arduino toolchain or physically tested here.
+
+---
+
+## Hardware Gallery
+
+### Front View – UGV Assembly
+
+![ROBOTiX UGV Front View](media/images/ugv-front-view.webp)
+
+The front assembly features an ultrasonic distance sensor
+and IR sensor modules for obstacle detection and line following.
+
+### Electronics and Wiring
+
+![ROBOTiX UGV Electronics](media/images/ugv-electronics-view.webp)
+
+The electronics assembly integrates the ESP32 controller,
+motor driver, breadboard connections and supporting circuitry.
+
