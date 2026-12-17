@@ -97,3 +97,24 @@ and IR sensor modules for obstacle detection and line following.
 The electronics assembly integrates the ESP32 controller,
 motor driver, breadboard connections and supporting circuitry.
 
+
+---
+
+## Dashboard Preview
+
+The ROBOTiX UGV provides a web-based control interface
+for manual driving, autonomous obstacle avoidance,
+line following and motor speed selection.
+
+### Dashboard Overview
+
+![Dashboard Overview](media/screenshots/dashboard-overview.webp)
+
+### Operating Modes and Speed Control
+
+![Modes and Speed](media/screenshots/dashboard-modes-and-speed.webp)
+
+### Manual Joystick Control
+
+![Joystick Control](media/screenshots/dashboard-manual-control.webp)
+
