@@ -78,18 +78,21 @@ The dashboard is served by the ESP32 itself. Its API routes are:
 
 ---
 
+
+---
+
 ## Hardware Gallery
 
 ### Front View – UGV Assembly
 
-![ROBOTiX UGV Front View](media/images/ugv-front-view.webp)
+![ROBOTiX UGV Front View](https://raw.githubusercontent.com/bhavishyadwivedi364-del/ROBOTiX-UGV-ESP32/main/media/images/ugv-front-view.webp.jpg)
 
 The front assembly features an ultrasonic distance sensor
 and IR sensor modules for obstacle detection and line following.
 
 ### Electronics and Wiring
 
-![ROBOTiX UGV Electronics](media/images/ugv-electronics-view.webp)
+![ROBOTiX UGV Electronics](https://raw.githubusercontent.com/bhavishyadwivedi364-del/ROBOTiX-UGV-ESP32/main/media/images/ugv-electronics-view.webp.jpg)
 
 The electronics assembly integrates the ESP32 controller,
 motor driver, breadboard connections and supporting circuitry.
